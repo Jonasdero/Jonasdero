@@ -79,11 +79,20 @@ My personal portfolio and professional home on the web, with a strong emphasis o
 Website platform for a local church with consent-based analytics, SEO, and Lighthouse-focused delivery.
 
 **Stack:** `Web` · `Consent` · `Analytics`
-[dev.cg-hersbruck.de](https://dev.cg-hersbruck.de)
+[cg-hersbruck.de](https://cg-hersbruck.de)
 
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### 🤝 Esra e.V.
+Association website with an integrated event calendar, clear content structure, and low-maintenance editing for a volunteer team.
+
+**Stack:** `Web` · `Calendar` · `SEO`
+[esra-ev.org](https://esra-ev.org)
+
+</td>
 <td width="50%" valign="top">
 
 ### 🏥 Polarion Delivery
@@ -92,7 +101,6 @@ Customer-specific work across requirements, risk, verification, validation, work
 **Stack:** `Polarion` · `Java` · `Velocity` · `JavaScript` · `ALM`
 
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
