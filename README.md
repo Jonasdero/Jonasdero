@@ -23,6 +23,7 @@
 | --- | --- | --- |
 | [**brain-mcp**](https://github.com/Jonasdero/brain-mcp) | Self-hosted MCP server for an Obsidian vault in git. OAuth 2.1, local hybrid search (FTS5 + vectors), guarded write tools as git commits. | `Python` · `MCP` · `OAuth 2.1` · `SQLite` · `Docker` |
 | [**aiqa**](https://github.com/Jonasdero/aiqa) | Local QA kanban and work tracker for AI coding agents. CLI, SQLite with a git audit log, web UI and MCP server, so agents and humans share one review and acceptance loop. | `TypeScript` · `Bun` · `SQLite` · `MCP` |
+| [**n8n-nodes-haben**](https://github.com/Jonasdero/n8n-nodes-haben) | n8n community node for [Haben](https://haben.app/), self-hosted bookkeeping for freelancers: contacts, invoice drafts, reads of all documents, and a trigger for signed webhooks. On npm with provenance; CI runs the n8n package scan. | `TypeScript` · `n8n` · `REST` · `Webhooks` |
 
 ---
 
